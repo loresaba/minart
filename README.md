@@ -23,8 +23,8 @@ At a lower resolution (left, `--scale 0.2`) the tool captures the general struct
 
 With higher resolution (right, `--scale 0.5`) the tool captures more details and complex edges.
 
-<img width="49%" alt="lenna-low" src="https://github.com/user-attachments/assets/2331f086-f572-4f96-ada8-826227d1d341" />
-<img width="49%" alt="lenna-high" src="https://github.com/user-attachments/assets/44517711-fca3-4f37-b948-8b97a00e4975" />
+<img width="49%" alt="lenna-low" src="https://github.com/user-attachments/assets/d00965d0-7341-4a8a-b1e3-32a8a6ece1ca" />
+<img width="49%" alt="lenna-high" src="https://github.com/user-attachments/assets/70b016dd-acab-4ed5-85dd-c893b3e62095" />
 
 How to build?
 ---
